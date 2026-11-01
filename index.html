@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pila — the smart pill wall</title>
+<meta name="description" content="Pila, the smart pill wall. Coming soon.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230E4A4C'/%3E%3Crect x='9' y='6' width='6' height='20' rx='3' fill='%23E8A33D'/%3E%3Crect x='17' y='6' width='6' height='20' rx='3' fill='%23CFE8E4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--deep:#0E4A4C;--ink:#0b2f31;--teal:#0E7C7B;--mint:#CFE8E4;--amber:#E8A33D;--coral:#D95D39;--leaf:#4E9A5B;--paper:#F4F8F7}
+  *{box-sizing:border-box;margin:0}
+  html,body{height:100%}
+  body{background:var(--deep);color:#fff;font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-direction:column;min-height:100vh}
+  main{flex:1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:56px;max-width:1080px;width:100%;margin:0 auto;padding:64px 28px}
+  .eyebrow{font:500 13px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mint);opacity:.8;margin-bottom:22px}
+  h1{font:600 clamp(64px,11vw,124px)/.92 Fraunces,Georgia,serif;letter-spacing:-.02em}
+  h1 span{color:var(--amber)}
+  .sub{font:600 clamp(22px,2.6vw,30px)/1.25 Fraunces,Georgia,serif;margin-top:18px;color:var(--mint)}
+  p.lede{margin-top:26px;max-width:30em;color:rgba(255,255,255,.82)}
+  .soon{display:inline-flex;align-items:center;gap:10px;margin-top:34px;padding:10px 16px;border:1px solid rgba(207,232,228,.35);border-radius:999px;font-size:15px;color:var(--mint)}
+  .soon i{width:8px;height:8px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 0 rgba(232,163,61,.6);animation:pulse 2.4s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(232,163,61,.55)}70%{box-shadow:0 0 0 10px rgba(232,163,61,0)}100%{box-shadow:0 0 0 0 rgba(232,163,61,0)}}
+  @media (prefers-reduced-motion:reduce){.soon i{animation:none}}
+  .contact{margin-top:22px;font-size:15px;color:rgba(255,255,255,.7)}
+  .contact a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(232,163,61,.7)}
+  .contact a:hover{border-color:#fff}
+  .wall{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;padding:22px;background:rgba(255,255,255,.05);border:1px solid rgba(207,232,228,.18);border-radius:22px;max-width:380px;justify-self:end;width:100%}
+  .cell{aspect-ratio:3/4;border-radius:12px;background:rgba(207,232,228,.08);display:flex;align-items:center;justify-content:center}
+  .pill{width:34%;height:62%;border-radius:999px}
+  .r{width:40%;height:30%}
+  .hub{grid-column:1/-1;height:34px;border-radius:12px;background:rgba(207,232,228,.14);display:flex;align-items:center;justify-content:center;gap:10px}
+  .hub b{width:9px;height:9px;border-radius:50%;background:var(--mint);opacity:.7}
+  .hub b:first-child{background:var(--amber);opacity:1}
+  footer{max-width:1080px;width:100%;margin:0 auto;padding:22px 28px 30px;font-size:13px;color:rgba(255,255,255,.5);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  @media (max-width:760px){main{grid-template-columns:1fr;gap:40px;padding:48px 20px}.wall{justify-self:start;max-width:320px}footer{padding:18px 20px 26px}}
+</style>
+</head>
+<body>
+<main>
+  <section>
+    <div class="eyebrow">Coming soon</div>
+    <h1>Pila<span>.</span></h1>
+    <div class="sub">The smart pill wall.</div>
+    <p class="lede">Every pill, counted. A calmer way to keep your daily vitamins and medications in order is on its way.</p>
+    <div class="soon"><i></i>In development</div>
+    <p class="contact">Questions or want updates? <a href="mailto:hello@pilasmartwall.com">hello@pilasmartwall.com</a></p>
+  </section>
+  <div class="wall" aria-hidden="true">
+    <div class="cell"><div class="pill" style="background:var(--amber)"></div></div>
+    <div class="cell"><div class="pill r" style="background:var(--mint)"></div></div>
+    <div class="cell"><div class="pill" style="background:var(--coral)"></div></div>
+    <div class="cell"><div class="pill r" style="background:#fff"></div></div>
+    <div class="cell"><div class="pill" style="background:var(--leaf)"></div></div>
+    <div class="cell"><div class="pill r" style="background:var(--amber)"></div></div>
+    <div class="cell"><div class="pill" style="background:#fff"></div></div>
+    <div class="cell"><div class="pill r" style="background:var(--leaf)"></div></div>
+    <div class="cell"><div class="pill" style="background:var(--mint)"></div></div>
+    <div class="cell"><div class="pill r" style="background:var(--coral)"></div></div>
+    <div class="hub"><b></b><b></b><b></b></div>
+  </div>
+</main>
+<footer><span>© 2026 Pila</span><span>pilasmartwall.com</span></footer>
+</body>
+</html>
